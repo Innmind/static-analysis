@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Bump Psalm to `~7.24`
+
 ## 2.0.0 - 2026-11-08
 
 ### Changed
